@@ -1,0 +1,6 @@
+data/cars.csv
+data/cars_clean.csv
+models/*.pkl
+plots/*.png
+__pycache__/
+.venv/
